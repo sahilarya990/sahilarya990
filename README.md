@@ -8,7 +8,38 @@
 
 - 📫 How to reach me **sahilarya2552@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1nAwWTFKq5GPNvAa2uAXeFj0lGb7vNi4T/view?usp=drivesdk]([https://drive.google.com/file/d/1nAwWTFKq5GPNvAa2uAXeFj0lGb7vNi4T/view?usp=drivesdk](https://drive.google.com/file/d/1VAAmBpsvzi3A6cQbc7Qaqjip61wflPLa/view?usp=sharing))
+<a 
+  href="https://drive.google.com/file/d/1VAAmBpsvzi3A6cQbc7Qaqjip61wflPLa/view?usp=sharing"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="experience-link"
+>
+  <span>📄</span>
+  <span>Know about my experiences</span>
+  <span class="arrow">↗</span>
+</a>
+.experience-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #b98cff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.experience-link .arrow {
+  transition: transform 0.3s ease;
+}
+
+.experience-link:hover {
+  color: #d5b5ff;
+}
+
+.experience-link:hover .arrow {
+  transform: translate(3px, -3px);
+}
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
