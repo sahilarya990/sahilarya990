@@ -31,11 +31,20 @@
 <a href="https://instagram.com/silence_vibes_990" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="silence_vibes_990" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> </p>
+<h2>🔗 Languages and Tools</h2>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sahilarya990&show_icons=true&locale=en&layout=compact" alt="sahilarya990" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html" height="55" alt="HTML5" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=css" height="55" alt="CSS3" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=js" height="55" alt="JavaScript" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sahilarya990&show_icons=true&locale=en" alt="sahilarya990" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sahilarya990&" alt="sahilarya990" /></p>vv
+<p>
+  <strong>HTML5</strong>
+  &nbsp;&nbsp;&nbsp;
+  <strong>CSS3</strong>
+  &nbsp;&nbsp;&nbsp;
+  <strong>JavaScript</strong>
+</p>
